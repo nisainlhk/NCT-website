@@ -17,22 +17,27 @@ header.navbar {
     margin-inline: auto;
     padding-block: 2rem;
     display: flex;
-    justify-content: space-around;
-    align-items: center;
+    justify-content: center;
     z-index: 9999;
-    position: fixed;
     background-color: white;
+}
+header .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
 }
 header h2 {
     font-size: 1.8rem;
     color: black;
+    margin: 0;
 }
    
 header.navbar .nav-list ul {
     padding-left: 0;
     display: flex;
     justify-content: center;
-    gap: 2rem 1rem;
+    gap: 2rem;
 }
    
 header.navbar .nav-list li {
@@ -54,10 +59,36 @@ header.navbar .nav-list li:hover a {
     background-color: #eff9bb;
     color: black;
 }
+header .social-media {
+    display: flex;
+    flex-direction: row; 
+    align-items: center;
+    gap: 10px;
+}
+  
+header .social-media ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px; 
+}
+header .social-media li {
+    list-style-type: none;
+}
+header .social-media a {
+    color: #6b6b6b;
+    font-size: 1.5rem;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+header .social-media a:hover {
+    color: #ff0000; 
+    transform: scale(1.2); 
+}
 
 main {
-    flex: 2;
-    padding: 20px;
+    display: flex;
+    padding: 50px;
+    max-width: 100%;
 }
 .hero {
     position: relative;
@@ -83,22 +114,10 @@ h1 {
     background-color: 	#eff9bb;
     font-size: 15px;
 }
-.logo {
-    border: 1px solid black;
-}
-.logo img {
-    width: 200px;
-}
 
 .desc .content {
     text-align: left;
     line-height: 1.6;
-}
-
-#main-content {
-    flex: 4;
-    display: flex;
-    flex-flow: column nowrap;
 }
 
 .timeline {
@@ -491,40 +510,6 @@ footer {
         font-size:2rem;
     }
 
-
-    main aside {
-        position: relative;
-        inset: unset;
-        width: 100%;
-    }
-
-    main aside .profile {
-        height: auto;
-        display: block;
-        margin: 0 auto;
-    }
-
-    main aside .profile ul {
-        display: flex;
-        flex-direction: row;
-        justify-content: center;
-        padding: 1rem;
-        border-radius: 0;
-        border: none;
-        background-color: #eff9bb;
-    }
-
-    main aside .profile li {
-        display: inline-block;
-    }
-
-    main aside .profile li a {
-        font-size: 1rem;
-    }
-
-    main aside .profile ul {
-        gap: 3rem;
-    }
     .footer {
         padding: 5px 0;
         font-size: 5rem;
